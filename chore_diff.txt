@@ -1,0 +1,35 @@
+diff --git a/lib/features/chore_board/presentation/screens/chore_board_screen.dart b/lib/features/chore_board/presentation/screens/chore_board_screen.dart
+index d7b5ec5..136a822 100644
+--- a/lib/features/chore_board/presentation/screens/chore_board_screen.dart
++++ b/lib/features/chore_board/presentation/screens/chore_board_screen.dart
+@@ -110,7 +110,7 @@ class ChoreBoardScreen extends StatelessWidget {
+                           },
+                           child: Container(
+                             height: 32.h,
+-                            width: 80.w,
++                            width: 90.w,
+                             padding: const EdgeInsets.symmetric(
+                                 horizontal: 8, vertical: 8),
+                             decoration: BoxDecoration(
+@@ -121,10 +121,10 @@ class ChoreBoardScreen extends StatelessWidget {
+                             child: Row(
+                               mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                               children: [
+-                                const Text(
++                                Text(
+                                   "Sort",
+-                                  style: TextStyle(
+-                                    fontSize: 15,
++                                  style: AppTextStyle.style(
++                                    fontSize: 15.sp,
+                                     fontWeight: FontWeight.w500,
+                                     color: Colors.black,
+                                   ),
+@@ -136,6 +136,7 @@ class ChoreBoardScreen extends StatelessWidget {
+                                           ? Icons.arrow_drop_down
+                                           : Icons.arrow_drop_up,
+                                       color: Colors.black,
++                                      size: 20,
+                                     ))
+ 
+                                 // Icon(
