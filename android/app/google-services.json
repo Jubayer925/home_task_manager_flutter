@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "463006062790",
+    "project_id": "orddu-ead3c",
+    "storage_bucket": "orddu-ead3c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:463006062790:android:aecceb8515899d1ea05fc7",
+        "android_client_info": {
+          "package_name": "com.orddu.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmNWDVFBM1Wchh7HIv9lxCfr48tP4Nhxw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:463006062790:android:5a068e5f8bfb2b84a05fc7",
+        "android_client_info": {
+          "package_name": "com.orduualex.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmNWDVFBM1Wchh7HIv9lxCfr48tP4Nhxw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
